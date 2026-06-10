@@ -28,7 +28,7 @@ function graphToFile(){
     outputStr = outputStr.concat('# Interactions\n', edgeStr[0].length.toString(),'\n', edgeStr[0].join('\n'),'\n');
 
     // Add Subs to file string
-    outputStr = outputStr.concat('# Subsitutions\n',edgeStr[1].length.toString(),'\n', edgeStr[1].join('\n'),'\n');
+    outputStr = outputStr.concat('# Substitutions\n',edgeStr[1].length.toString(),'\n', edgeStr[1].join('\n'),'\n');
 
     //Download File
     let fileName = prompt("Please the name for the file to save", "aSpin-Config");
@@ -55,7 +55,7 @@ function nodesToString(){
 
         line += node["label"] + " "; // name
         line += node["theta"] + " "; // theta
-        line += node["thetaInc"] + " "; // theta incremator
+        line += node["thetaInc"] + " "; // theta incrementor
         line += node["phi"] + " "; // phi
         line += node["phiInc"] + " "; // phi incrementor
         line += (node["x"] / 250) + " "; // x pos
