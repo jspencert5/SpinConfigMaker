@@ -130,6 +130,16 @@ function generateSiteID(x, y){
 
 function upsertSite(label, x, y, theta, thetaInc, phi, phiInc, type){
     console.log(type);
+
+    const matches = nodes.get({
+        filter: (node) => node.label === label
+    });
+
+    if (matches.length !== 0) {
+        alert(`A site with id "${label}" already exists, please use a different site name.`);
+        return;
+    }
+
     id = generateSiteID(x,y)
     x = parseFloat(x) * 250
     y = parseFloat(y) * -250
